@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Costura Norte · Moda y Estilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="top-promo">Envío Gratis a todo México · Hasta 9 MSI con tarjetas participantes</div>
+
+  <nav class="navbar">
+    <div class="wrap nav-inner">
+      <div class="brand">
+        <span class="brand-logo">COSTURA NORTE</span>
+        <span class="brand-sub">es parte de tu vida</span>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="bag-btn" id="btn-admin" aria-label="Panel Administrador">Admin</button>
+        <button class="bag-btn" id="fab" aria-label="Abrir mi bolsa">
+          Mi Bolsa <b id="cnt">0</b>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header class="hero">
+      <span class="hero-badge">COLECCIÓN DE TEMPORADA</span>
+      <h1>Estrena hoy, págalo a tu ritmo</h1>
+      <p class="hi">Ropa para el calor regio, la oficina con el aire a tope y el fin de semana. Calidad departamental con envío directo a tu puerta.</p>
+    </header>
+
+    <div class="bar">
+      <div class="chips" id="chips"></div>
+      <label class="sort-lbl">Ordenar:
+        <select id="sort">
+          <option value="0">Relevancia</option>
+          <option value="1">Menor precio</option>
+          <option value="2">Mayor precio</option>
+        </select>
+      </label>
+    </div>
+
+    <main class="grid" id="grid"></main>
+  </div>
+
+  <footer>
+    Costura Norte México · Monterrey, N.L. · Cambios y devoluciones sin costo.
+  </footer>
+
+  <!-- Modal Detalle -->
+  <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Detalle del producto">
+    <div class="md" id="md"></div>
+  </div>
+
+  <!-- Modal Pago -->
+  <div class="ov" id="chk-ov" role="dialog" aria-modal="true" aria-label="Finalizar compra">
+    <div class="md chk-md" id="chk-md"></div>
+  </div>
+
+  <!-- Modal Administrador -->
+  <div class="ov" id="adm-ov" role="dialog" aria-modal="true" aria-label="Panel de Administrador">
+    <div class="md chk-md" id="adm-md"></div>
+  </div>
+
+  <!-- Drawer Mi Bolsa -->
+  <aside class="dr" id="dr" aria-label="Mi bolsa">
+    <div class="dr-head">
+      <h2>Mi Bolsa</h2>
+      <button class="x-dr" id="cx" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="items" id="items"></div>
+    <div class="dr-foot">
+      <div class="tot"><span>Total</span><span id="tot"></span></div>
+      <button class="btn ac full" id="pay">Pagar ahora</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
